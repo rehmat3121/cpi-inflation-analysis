@@ -20,6 +20,6 @@ This project analyzes monthly **Consumer Price Index (CPI)** data for India usin
 
 ## 📬 Contact
 For queries or collaboration:  
-📧 mrasaifi1999@gmail.com  
+📧 tamhersaifi@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/mohd-rehmat-ali-492677281)
 
